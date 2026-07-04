@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "question": "What is Python?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 2,
+        "question": "What is the difference between a list and a tuple?",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 3,
+        "question": "Explain object-oriented programming.",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 4,
+        "question": "What are decorators in Python?",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 5,
+        "question": "Explain multithreading and multiprocessing.",
+        "difficulty": "Hard"
+    }
+]
